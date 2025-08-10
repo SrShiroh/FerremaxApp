@@ -314,7 +314,7 @@ public class AdminMainFrame extends JFrame {
         panel.setBackground(new Color(245, 245, 245));
         panel.setBorder(BorderFactory.createEmptyBorder(5, 15, 5, 15));
 
-        JLabel lblStatus = new JLabel("© 2025 Ferremax - Coded by Santiago & Facundo");
+        JLabel lblStatus = new JLabel("© 2025 Ferremax - Coded by Shiroh & Facundo");
         lblStatus.setFont(new Font("Arial", Font.PLAIN, 12));
         panel.add(lblStatus, BorderLayout.WEST);
 

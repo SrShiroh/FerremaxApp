@@ -262,7 +262,7 @@ public class AdminRegister extends JFrame {
         panel.setBackground(new Color(245, 245, 245));
         panel.setBorder(BorderFactory.createEmptyBorder(15, 20, 15, 20));
 
-        JLabel lblCopyright = new JLabel("© 2025 Ferremax - Coded by Santiago & Facundo");
+        JLabel lblCopyright = new JLabel("© 2025 Ferremax - Coded by Shiroh & Facundo");
         lblCopyright.setFont(new Font("Arial", Font.PLAIN, 12));
         lblCopyright.setForeground(new Color(100, 100, 100));
         panel.add(lblCopyright, BorderLayout.WEST);
