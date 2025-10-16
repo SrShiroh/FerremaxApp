@@ -1,5 +1,7 @@
 # Ferremax-App
 
+(Este proyecto fue creado con la finalidad de presentarlo como examén de fin de semestre de la materia Programación orientada a objetos)
+
 ## Descripción
 
 Ferremax-App es una aplicación simple de escritorio diseñada para la gestión interna de una empresa. Permite a los administradores y empleados interactuar con un sistema centralizado para gestionar usuarios y solicitudes de manera eficiente.
