@@ -26,9 +26,13 @@ public class DatabaseConnection {
                 logger.error("No se pudo encontrar el archivo db.properties");
             } else {
                 properties.load(input);
-                URL = properties.getProperty("db.url");
-                USER = properties.getProperty("db.username");
-                PASSWORD = properties.getProperty("db.password");
+                URL = System.getenv().getOrDefault("DB_URL", properties.getProperty("db.url"));
+                USER = System.getenv().getOrDefault("DB_USER", properties.getProperty("db.username"));
+                String propPass = properties.getProperty("db.password");
+                if ("${DB_PASSWORD}".equals(propPass)) {
+                    propPass = "";
+                }
+                PASSWORD = System.getenv().getOrDefault("DB_PASSWORD", propPass);
 
                 if (URL == null || USER == null || PASSWORD == null) {
                     logger.error("Faltan una o más propiedades de base de datos en db.properties (db.url, db.username, db.password)");

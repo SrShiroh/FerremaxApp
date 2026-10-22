@@ -1,4 +1,3 @@
-DROP DATABASE sistema_reparaciones_ac;
 CREATE DATABASE IF NOT EXISTS sistema_reparaciones_ac;
 USE sistema_reparaciones_ac;
 
